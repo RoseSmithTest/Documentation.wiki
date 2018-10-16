@@ -40,4 +40,8 @@ For the purposes of testing content delivery to low-bandwidth locations, we reco
 emulate as closely as possible the WAN configuration of your production setup, sepcifically the
 available bandwdith. You can do this using NEWT, a VYOS Linux Router, or method of your choice.
 
+# Features Overview
+StifleR is designed to provide two main enhancements to Enterprise-wide Content Distribution.
+* To greatly reduce the volume of WAN traffic transferred from content servers to remote client systems by using Microsoft Peer to Peer technology.
+* To provide granular monitoring and control over the volume of WAN (and LAN) traffic, and provide administrators with the ability to optimize network utilization and effectively control bandwidth usage.
 
