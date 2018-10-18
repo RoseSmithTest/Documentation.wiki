@@ -63,4 +63,82 @@ We are now ready to install the StifleR server component.
 From an Elevated Command prompt launch **StifleR.Installer64.msi**.  
 
 
-![](https://github.com/RoseSmithTest/Documentation/blob/Images/Quickstart1.PNG)
+![](https://github.com/RoseSmithTest/Documentation/blob/Images/Quickstart1.PNG)  
+
+![](https://github.com/RoseSmithTest/Documentation/blob/Images/Quickstart2.PNG)  
+
+![](https://github.com/RoseSmithTest/Documentation/blob/Images/Quickstart3.PNG)  
+
+**NOTE: If you select an old expired license file the installer will continue but the StifleR service may stop soon after starting.**  
+
+![](https://github.com/RoseSmithTest/Documentation/blob/Images/Quickstart4.PNG)  
+
+![](https://github.com/RoseSmithTest/Documentation/blob/Images/Quickstart5.PNG)  
+
+![](https://github.com/RoseSmithTest/Documentation/blob/Images/Quickstart6.PNG)  
+
+### Server Installation - Post Installation Checks
+
+* Check that the service is running - not stopped or in any other state  
+![](https://github.com/RoseSmithTest/Documentation/blob/Images/Quickstart7.PNG)  
+* Navigate to the StifleR installation directory  
+![](https://github.com/RoseSmithTest/Documentation/blob/Images/Quickstart8.PNG)  
+
+* Check for the License.nfo files. If this is missing the service may not be licensed properly.
+* Open up the configuration file (StifleR.Service.exe.config ) and check that the expected values are present. For a detailed description of each value see the Planning and Deployment Guide  
+![](https://github.com/RoseSmithTest/Documentation/blob/Images/Quickstart9.PNG)  
+
+* Open up the Windows Event Viewer MMC and check that StifleR Server events are being logged:  
+![](https://github.com/RoseSmithTest/Documentation/blob/Images/Quickstart10.PNG)  
+
+* Open up wbemtest.exe and connect to the Root\StifleR namespace.  
+![](https://github.com/RoseSmithTest/Documentation/blob/Images/Quickstart11.PNG)  
+
+* Open up the StifleREngine class:  
+![](https://github.com/RoseSmithTest/Documentation/blob/Images/Quickstart12.PNG)  
+
+* Ensure you can see the WMI methods:  
+![](https://github.com/RoseSmithTest/Documentation/blob/Images/Quickstart13.PNG) 
+
+* Hit the Instances button:  
+![](https://github.com/RoseSmithTest/Documentation/blob/Images/Quickstart14.PNG)  
+
+* You should see the default Instance of the StifleREngine with the ID of 1:  
+![](https://github.com/RoseSmithTest/Documentation/blob/Images/Quickstart15.PNG)  
+
+* Select this Instance. Scroll down in the properties window. Ensure that LicensedVersion isnot null and that the other values are similar to those below  
+![](https://github.com/RoseSmithTest/Documentation/blob/Images/Quickstart16.PNG)  
+
+## StifleR Client Installation  
+
+### Pre-requisite
+
+* Windows 7 SP1 or later
+ * Supported are x86 or x64 versions of the operating systems
+ * Professional, Enterprise or Ultimate versions
+* Newer Educational SKU is also supported
+* Microsoft .Net 4.6.2 must be installed on the client  
+
+The client is a .Net executable with some C++ helper DLLs. It will run on any operating system that is
+capable of running .Net 4.6 and BranchCache. This includes most operating systems from Windows
+7SP1 and above with the exceptions of Home and other consumer versions of Windows.
+Client Modes
+• For the purposes of testing we will be installing the StifleR Client in ’Service Mode’
+Automated Installation
+You can install the StifleR Client interactively, via the MSI wizard based install. This is described in
+the StifleR Planning and Deployment guide. For the purposes of expediency and testing however, we
+will install the client using the MSI command line.
+For example:
+To install the StifleR Client with default settings, in Windows Service Based Mode with a single
+StifleR server defined , and the URL for the StifleR rules XML download, run the following command
+line from an elevated command prompt:
+msiexec /i StifleR.ClientApp.Installer64.msi INSTALLTYPE=2 STIFLERSERVERS=http://yourserverfqdn:1414
+STIFLERULEZURL="http://yourserverfqdn/StiflerRules/StifleRulez.xml" UPDATERULESTIMERINSEC=”3600” /qn
+The full table showing the available MSI properties, switches, options and defaults can be found in
+the Planning and Deployment guide.
+Post Installation Checks
+Service Driven Mode
+• Check that the 2Pint Software StifleR Client Service is Running
+
+
+
