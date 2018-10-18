@@ -19,7 +19,7 @@ This file contains a simple rule set that defines the content download jobs and 
 Place the **stiflerulez.xml** in the following folder on the StifleR server:  
 `C:\ProgramData\2Pint Software\StifleR\Rules`
 
-##### Create a Virtual folder in IIS
+##### Create a Virtual Folder in IIS
 From an elevated PowerShell prompt, execute the following command:  
 `New-WebVirtualDirectory -Site "Default Web Site" -Name StiflerRules -
 PhysicalPath “C:\ProgramData\2Pint Software\StifleR\Rules”`  
@@ -80,3 +80,5 @@ From an Elevated Command prompt launch **StifleR.Installer64.msi**.
 
 * Select this Instance. Scroll down in the properties window. Ensure that LicensedVersion isnot null and that the other values are similar to those below  
 ![](https://github.com/RoseSmithTest/Documentation/blob/Images/Quickstart16.PNG)  
+  
+Next: [StifleR-Client-Installation](https://github.com/RoseSmithTest/Documentation/wiki/StifleR-Client-Installation)
