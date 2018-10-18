@@ -60,5 +60,7 @@ Note: If you do not configure your own internal rules definition file, the clien
 We are now ready to install the StifleR server component.  
 
 ##### Installation
-From an Elevated Command prompt launch **StifleR.Installer64.msi**.
+From an Elevated Command prompt launch **StifleR.Installer64.msi**.  
 
+
+![](https://github.com/RoseSmithTest/Documentation/blob/Images/Quickstart1.PNG)
