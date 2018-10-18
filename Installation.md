@@ -26,3 +26,4 @@ A successful StifleR deployment relies on a correctly installed and configured M
 * Configure Subnet Description
 * Configure Delivery Optimization
 
+Next: [StifleR-Server-Installation](https://github.com/RoseSmithTest/Documentation/wiki/StifleR-Server-Installation)
