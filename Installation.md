@@ -1,7 +1,7 @@
 ## Order of Installation
 For a typical StifleR implementation the order in which you should deploy and configure each component of the system is as follows:-
 
-### Enable and Configure your Microsoft P2P infrastructure
+### Enable and Configure your Microsoft P2P Infrastructure
 A successful StifleR deployment relies on a correctly installed and configured Microsoft P2P infrastructure. This is beyond the scope of this document but, as usual, there’s a lot of useful information and links on the 2PintSoftware.com website to help in this regard.
 
 ### Deploy 2Pint Microsoft P2P Reporting (Optional)
