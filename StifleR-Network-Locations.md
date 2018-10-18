@@ -38,4 +38,6 @@ The quickstart configuration is now complete and you are ready to start testing 
 
 Open the main dashboard on the StifleR server – [http://myserver/stiflerdashboard/#/all](http://myserver/stiflerdashboard/#/all)  
 
-There you should now see the clients that were added in the previous steps. Drill down to your test subnet using the pop-out menu on the left side of the main dashboard to see more detailed info.
+There you should now see the clients that were added in the previous steps. Drill down to your test subnet using the pop-out menu on the left side of the main dashboard to see more detailed info.  
+
+Next: [Example-StifleR-Rules-Definition](https://github.com/RoseSmithTest/Documentation/wiki/Example-StifleR-Rules-Definition)
