@@ -1,5 +1,3 @@
-# Installation
-
 ## Order of Installation
 For a typical StifleR implementation the order in which you should deploy and configure each component of the system is as follows:-
 
