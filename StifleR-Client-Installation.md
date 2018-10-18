@@ -32,3 +32,6 @@ The full table showing the available MSI properties, switches, options and defau
 ![](https://github.com/RoseSmithTest/Documentation/blob/Images/Quickstart17.PNG)  
 
 * Check that the service is generating Event log entries to the StifleR event log  
+ 
+
+Next: [StifleR-Network-Locations](https://github.com/RoseSmithTest/Documentation/wiki/StifleR-Network-Locations)
